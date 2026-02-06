@@ -1,0 +1,11 @@
+# Security: Never upload secrets
+.env
+
+# Python junk
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# Database (we don't want to upload your local test data)
+database.db
